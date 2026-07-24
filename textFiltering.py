@@ -2,13 +2,11 @@ import os
 import re
 
 # --- CONFIGURATION ---
-TARGET_DIRECTORY = r"C:\Users\lukej\Desktop\audio test\Promos\Transcribed"
+TARGET_DIRECTORY = r"PATH_TO_YOUR_TRANSCRIPTS"  # Update this path to your transcripts folder
 
 # Add the specific wording or phrases you are hunting for here
 KEYWORDS = [
-   "stream us",
-    "Stream us",
-    "Stream Us"
+   "KEYWORDS"
 ]
 # ---------------------
 

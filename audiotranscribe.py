@@ -4,7 +4,7 @@ from faster_whisper import WhisperModel
 # Load a fast, highly accurate model (runs on CPU or NVIDIA/Apple GPU)
 model = WhisperModel("small", device="cpu", compute_type="int8")
 
-audio_dir = r"C:\Users\lukej\Desktop\audio test\Promos\Radio Promos"
+audio_dir = r"Path_to_your_audio_files"  # Update this path to your audio files folder
 
 for file in os.listdir(audio_dir):
     if file.endswith(".mp3"):
